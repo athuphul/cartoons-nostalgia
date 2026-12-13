@@ -51,6 +51,13 @@ body {
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   position: relative;
   z-index: 100;
+  gap: 16px;
+}
+
+.nav-left {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
 }
 
 .nav-left .logo {
@@ -61,23 +68,7 @@ body {
 
 .logo-icon {
   font-size: 1.6rem;
-}
-
-.logo-title {
-  font-family: var(--font-pixel);
-  font-size: 0.9rem;
-  letter-spacing: 1px;
-  color: var(--accent-gold);
-  text-shadow: 0 0 10px rgba(233, 196, 106, 0.4);
-}
-
-.logo-tag {
-  font-size: 0.75rem;
-  color: #8b8f9e;
-  background: rgba(255, 255, 255, 0.06);
-  padding: 2px 8px;
-  border-radius: 12px;
-  margin-left: 6px;
+  line-height: 1;
 }
 
 .live-status {
@@ -88,9 +79,11 @@ body {
   padding: 6px 16px;
   border-radius: 20px;
   border: 1px solid rgba(255, 255, 255, 0.06);
-  max-width: 480px;
+  max-width: 460px;
+  flex: 0 1 460px;
   overflow: hidden;
   white-space: nowrap;
+  min-width: 0;
 }
 
 .status-dot {
@@ -100,6 +93,7 @@ body {
   background: var(--accent-red);
   box-shadow: 0 0 8px var(--accent-red);
   animation: pulse-dot 2s infinite;
+  flex-shrink: 0;
 }
 
 .status-dot.playing {
@@ -117,6 +111,7 @@ body {
   font-weight: 700;
   color: #888;
   letter-spacing: 0.5px;
+  flex-shrink: 0;
 }
 
 .now-playing-title {
@@ -125,6 +120,9 @@ body {
   color: #fff;
   text-overflow: ellipsis;
   overflow: hidden;
+  white-space: nowrap;
+  flex: 1;
+  min-width: 0;
 }
 
 .mode-pill {
@@ -136,11 +134,13 @@ body {
   padding: 2px 8px;
   border-radius: 10px;
   text-transform: uppercase;
+  flex-shrink: 0;
 }
 
 .nav-actions {
   display: flex;
   gap: 10px;
+  flex-shrink: 0;
 }
 
 .nav-btn {
@@ -909,6 +909,7 @@ body {
   padding: 16px 24px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   background: #25242d;
+  flex-shrink: 0;
 }
 
 .modal-title {
@@ -934,10 +935,14 @@ body {
 
 .modal-tabs {
   display: flex;
-  overflow-x: auto;
+  flex-wrap: wrap;
+  gap: 2px 4px;
   background: #18171d;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  padding: 4px 16px 0;
+  padding: 6px 16px 0;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 50;
 }
 
 .modal-tab {
@@ -945,12 +950,13 @@ body {
   border: none;
   border-bottom: 3px solid transparent;
   color: #999;
-  padding: 10px 14px;
-  font-size: 0.85rem;
+  padding: 9px 11px;
+  font-size: 0.8rem;
   font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
   transition: all 0.2s ease;
+  flex-shrink: 0;
 }
 
 .modal-tab:hover {
@@ -965,7 +971,10 @@ body {
 .modal-body {
   padding: 20px 24px;
   overflow-y: auto;
-  flex: 1;
+  flex: 1 1 auto;
+  min-height: 0;
+  position: relative;
+  z-index: 1;
 }
 
 .tab-pane {

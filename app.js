@@ -13,8 +13,8 @@
     isPowerOn: false,
     volume: 80,
     isMuted: false,
-    currentChannel: 1,
-    currentMode: 'broadcast', // 'broadcast' | 'intros' | 'ads' | 'episodes'
+    currentChannel: 9,
+    currentMode: 'shuffle',   // Defaults to Retro TV Surf on open
     broadcastStep: 'intro',   // 'intro' -> 'episode' -> 'ad'
     currentVideo: null,
     scanlines: true,
@@ -622,10 +622,7 @@
   // =========================================================================
   // Channel Tuning & Surfing
   // =========================================================================
-  function tuneToChannel(channelNum, playNoise = true) {
-    flashRemoteLed();
-    if (playNoise) playClickSound();
-
+  function selectChannelUI(channelNum) {
     state.currentChannel = channelNum;
     el.remoteChDisplay.textContent = `CH ${String(channelNum).padStart(2, '0')}`;
 
@@ -640,6 +637,15 @@
     document.querySelectorAll('.channel-card').forEach(card => {
       card.classList.toggle('active', parseInt(card.dataset.num, 10) === channelNum);
     });
+
+    return ch;
+  }
+
+  function tuneToChannel(channelNum, playNoise = true) {
+    flashRemoteLed();
+    if (playNoise) playClickSound();
+
+    const ch = selectChannelUI(channelNum);
 
     if (playNoise) {
       triggerStaticBurst(280);
@@ -1127,6 +1133,9 @@
     initStaticCanvas();
     setupEventListeners();
     await loadDataFiles();
+
+    // Always default to Channel 9 (Retro TV Surf) upon webpage open
+    selectChannelUI(9);
 
     // Default standby state
     el.screenGlass.classList.add('off');

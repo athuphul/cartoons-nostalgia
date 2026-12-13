@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nostalgia TV - 90s Cartoon & Commercial Simulator</title>
+  <title>Throwback Indian television</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,11 +41,11 @@
           <!-- On-Screen Display (OSD) -->
           <div class="crt-osd" id="crtOsd">
             <div class="osd-top-row">
-              <span class="osd-channel" id="osdChannel">CH 01</span>
-              <span class="osd-network" id="osdNetwork">CARTOON NETWORK</span>
+              <span class="osd-channel" id="osdChannel">CH 09</span>
+              <span class="osd-network" id="osdNetwork">RETRO TV SURF</span>
             </div>
-            <div class="osd-title" id="osdTitle">SWAT KATS</div>
-            <div class="osd-badge" id="osdBadge">CARTOON INTRO</div>
+            <div class="osd-title" id="osdTitle">SHUFFLE ALL</div>
+            <div class="osd-badge" id="osdBadge">SURF MODE</div>
             <div class="osd-volume-bar" id="osdVolumeBar">
               VOL <span id="osdVolumeTicks">■■■■■■□□□□</span>
             </div>
@@ -85,9 +86,7 @@
   <header class="top-nav">
     <div class="nav-left">
       <div class="logo">
-        <span class="logo-icon">📺</span>
-        <span class="logo-title">CARTOONS NOSTALGIA</span>
-        <span class="logo-tag">90s Indian TV Simulator</span>
+        <span class="logo-icon" title="Throwback Indian television">📺</span>
       </div>
     </div>
 
@@ -96,7 +95,7 @@
       <span class="status-dot"></span>
       <span class="now-playing-label">NOW PLAYING:</span>
       <span class="now-playing-title" id="nowPlayingTitle">TV Off</span>
-      <span class="mode-pill" id="currentModePill">BROADCAST MODE</span>
+      <span class="mode-pill" id="currentModePill">RETRO SURF</span>
     </div>
 
     <div class="nav-actions">
@@ -139,7 +138,7 @@
         </div>
 
         <div class="remote-center-display">
-          <div class="remote-ch-display" id="remoteChDisplay">CH 01</div>
+          <div class="remote-ch-display" id="remoteChDisplay">CH 09</div>
           <div class="remote-led" id="remoteLed"></div>
         </div>
 
@@ -168,7 +167,7 @@
 
       <!-- Quick Category Selectors -->
       <div class="remote-categories">
-        <button class="cat-btn active" id="btnModeBroadcast" data-mode="broadcast">
+        <button class="cat-btn" id="btnModeBroadcast" data-mode="broadcast">
           📺 Flow (All)
         </button>
         <button class="cat-btn" id="btnModeIntros" data-mode="intros">

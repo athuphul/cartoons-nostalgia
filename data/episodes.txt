@@ -1,12 +1,14 @@
-# Nostalgic Full Cartoon Episodes
+# Nostalgic Full Cartoon & Show Episodes
 # Add one YouTube URL or Video ID per line
 
-https://www.youtube.com/watch?v=pEl3-0GHyoQ # Tom and Jerry Classic Mega Compilation
-https://www.youtube.com/watch?v=KKt_8kN3cpE # Shinchan (Hindi Episode)
-https://www.youtube.com/watch?v=KAwHZK9O1eQ # Doraemon (Hindi Episode)
-https://www.youtube.com/watch?v=f1Nn7TUwa2g # The Jungle Book (Hindi) - Mowgli Episode 1
-https://www.youtube.com/watch?v=26ZopF_pHDY # Popeye The Sailor Full Classic Episodes
-https://www.youtube.com/watch?v=HOYpAgWPTps # Mr Bean The Animated Series
-https://www.youtube.com/watch?v=H0ZQqPejhaE # Superman 1941 Fleischer Studios Classic
-https://www.youtube.com/watch?v=equDXjlJZd0 # Looney Tunes Bugs Bunny Classic Episodes
-https://www.youtube.com/watch?v=YZiGDqWNLX4 # The Pink Panther Show Episode 1
+https://www.youtube.com/watch?v=pEl3-0GHyoQ # Tom and Jerry - Classic Cartoon Mega Compilation
+https://www.youtube.com/watch?v=KKt_8kN3cpE # Shinchan - Classic Hindi Episode
+https://www.youtube.com/watch?v=KAwHZK9O1eQ # Doraemon - Classic Hindi Episode
+https://www.youtube.com/watch?v=f1Nn7TUwa2g # The Jungle Book (Hindi) - Mowgli Ki Kahani Episode 1
+https://www.youtube.com/watch?v=26ZopF_pHDY # Popeye The Sailor - Classic Cartoon Episodes
+https://www.youtube.com/watch?v=HOYpAgWPTps # Mr. Bean The Animated Series - Ice Cream Episode
+https://www.youtube.com/watch?v=H0ZQqPejhaE # Superman (1941) - Classic Fleischer Studios Episode
+https://www.youtube.com/watch?v=equDXjlJZd0 # Looney Tunes - Bugs Bunny Classic Episodes
+https://www.youtube.com/watch?v=YZiGDqWNLX4 # The Pink Panther Show - Episode 1 (The Pink Phink)
+https://www.youtube.com/watch?v=v9rWa1dG3l8 # Oswald - The Biggest Wish & Stopped Clock (Hindi/Classic)
+https://www.youtube.com/watch?v=A5CyDtmp0EA # Noddy in Toyland - Toy Town's Winning Team (Hindi)
