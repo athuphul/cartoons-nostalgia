@@ -113,9 +113,9 @@
   },
   {
     "id": "6xKWiCMKKJg",
-    "title": "Pokémon Season 1: Indigo League - Opening Theme (Gotta Catch 'Em All)",
+    "title": "Pok\u00e9mon Season 1: Indigo League - Opening Theme (Gotta Catch 'Em All)",
     "url": "https://www.youtube.com/watch?v=6xKWiCMKKJg",
-    "show": "Pokémon",
+    "show": "Pok\u00e9mon",
     "channel": "Cartoon Network"
   },
   {
@@ -138,5 +138,82 @@
     "url": "https://www.youtube.com/watch?v=DZGN9fZvQhc",
     "show": "Spider-Man",
     "channel": "Fox Kids"
+  },
+  {
+    "id": "bgSyDMbQTUg",
+    "title": "Beyblade Metal Fusion - Hindi Opening (Chalein Chalo)",
+    "url": "https://www.youtube.com/watch?v=bgSyDMbQTUg",
+    "show": "Beyblade",
+    "channel": "Cartoon Network"
+  },
+  {
+    "id": "zIWWDqGLmNM",
+    "title": "Takeshi's Castle - Classic Hindi Intro with Javed Jaffrey",
+    "url": "https://www.youtube.com/watch?v=zIWWDqGLmNM",
+    "show": "Takeshi's Castle",
+    "channel": "Pogo"
+  },
+  {
+    "id": "x7q7hDs-OWY",
+    "title": "Shaka Laka Boom Boom - Original Title Track (Sanju)",
+    "url": "https://www.youtube.com/watch?v=x7q7hDs-OWY",
+    "show": "Shaka Laka Boom Boom",
+    "channel": "Star Plus"
+  },
+  {
+    "id": "jy3PUHpTJ5I",
+    "title": "Shararat - Thoda Jaadu Thodi Nazaakat (Title Song)",
+    "url": "https://www.youtube.com/watch?v=jy3PUHpTJ5I",
+    "show": "Shararat",
+    "channel": "Star Plus"
+  },
+  {
+    "id": "hCAKpoI4ILk",
+    "title": "Son Pari - Altu Jalaaltu Aayi Balaa Ko Taaltu (Title Song)",
+    "url": "https://www.youtube.com/watch?v=hCAKpoI4ILk",
+    "show": "Son Pari",
+    "channel": "Star Plus"
+  },
+  {
+    "id": "IcT3t-0Yfr4",
+    "title": "Shaktimaan - Original Title Theme (Mukesh Khanna)",
+    "url": "https://www.youtube.com/watch?v=IcT3t-0Yfr4",
+    "show": "Shaktimaan",
+    "channel": "Doordarshan"
+  },
+  {
+    "id": "-PrnNgI3aOA",
+    "title": "Ben 10 - Original Classic Opening Theme Song",
+    "url": "https://www.youtube.com/watch?v=-PrnNgI3aOA",
+    "show": "Ben 10",
+    "channel": "Cartoon Network"
+  },
+  {
+    "id": "R4vjJrGeh1c",
+    "title": "Dragon Ball Z - Rock the Dragon (Classic Opening)",
+    "url": "https://www.youtube.com/watch?v=R4vjJrGeh1c",
+    "show": "Dragon Ball Z",
+    "channel": "Cartoon Network"
+  },
+  {
+    "id": "vDcB1DDVQHs",
+    "title": "Oswald - Nostalgic Opening Theme Track (Hindi)",
+    "url": "https://www.youtube.com/watch?v=vDcB1DDVQHs",
+    "show": "Oswald",
+    "channel": "Pogo"
+  },
+  {
+    "id": "Q2Ab4vcyltU",
+    "title": "Make Way for Noddy - Hindi Opening Theme",
+    "url": "https://www.youtube.com/watch?v=Q2Ab4vcyltU",
+    "show": "Noddy",
+    "channel": "Pogo"
+  },
+  {
+    "id": "izI73e53Ax0",
+    "title": "Kochikame - Hindi Opening Song (Dekho Dekho Aa Gaya)",
+    "url": "https://www.youtube.com/watch?v=izI73e53Ax0",
+    "show": "Kochikame",
+    "channel": "Hungama"
   }
 ]

@@ -120,7 +120,7 @@ def run_server():
         sys.exit(1)
 
     print("=" * 60)
-    print("📺  NOSTALGIA TV - 90s CARTOON & COMMERCIAL SIMULATOR")
+    print("📺  THROWBACK INDIAN TELEVISION")
     print("=" * 60)
     print(f" Server running at: http://localhost:{port}")
     print(f" Root Directory:   {DIRECTORY}")

@@ -1,10 +1,10 @@
-# Nostalgia TV: 90s Cartoons & Commercials Simulator 📺✨
+# Throwback Indian television 📺✨
 
-A vibe-coded nostalgic web app that transports you back to childhood Sunday mornings in the 1990s and early 2000s. 
+A vibe-coded nostalgic web app that transports you back to childhood Sunday mornings and afternoon TV in India.
 
-Featuring an illustrated vintage living room with parents drinking tea, kids sitting on the rug, and a classic CRT television playing your favorite cartoon intros, nostalgic commercial breaks, and full cartoon episodes directly from YouTube!
+Featuring an illustrated vintage Indian living room with parents drinking tea, kids sitting on the rug, and a classic CRT television playing your favorite shows, cartoon intros, nostalgic commercial breaks, and episodes directly from YouTube!
 
-![Nostalgia TV](assets/tv_living_room.jpg)
+![Throwback Indian television](assets/tv_living_room.jpg)
 
 ---
 
@@ -15,20 +15,21 @@ Featuring an illustrated vintage living room with parents drinking tea, kids sit
   - Realistic CRT curved glass, scanlines overlay, glossy glare reflection, and bezel vignette.
   - Authentic CRT power-on flash and phosphor sweep animation.
   - Analog TV static snow with synthesized white noise bursts when tuning or changing channels.
-  - Matrix-green On-Screen Display (OSD) showing Channel (`CH 01`), Network (`CARTOON NETWORK`), volume levels, and current show title.
+  - Matrix-green On-Screen Display (OSD) showing Channel, Network, volume levels, and current show title.
+  - **Defaults to Channel 09 (Retro TV Surf)** upon opening for instant nostalgic channel surfing!
 
 - **Sunday Morning TV Broadcast Simulator**:
   - **Broadcast Flow Mode**: Follows authentic TV scheduling:
-    $$\text{Cartoon Intro} \longrightarrow \text{Full Episode} \longrightarrow \text{Vintage Commercial Break} \longrightarrow \text{Next Show Intro}\dots$$
+    $$\text{Intro / Title Song} \longrightarrow \text{Full Episode} \longrightarrow \text{Vintage Commercial Break} \longrightarrow \text{Next Show}\dots$$
   - Automatically advances to the next video as soon as the current one ends.
 
-- **Curated 90s & 2000s Nostalgic Content**:
+- **Curated Nostalgic Content**:
   - **Disney & Nickelodeon Intros**: *Drake & Josh*, *That's So Raven*, *Life with Derek*, *The Suite Life of Zack & Cody*, *The Suite Life on Deck*, *Hannah Montana*, *Phineas and Ferb*.
-  - **Cartoon Network Classics**: *Ed, Edd n Eddy*, *The Powerpuff Girls*, *Dexter's Laboratory*, *Johnny Bravo*, *Swat Kats*, *Courage the Cowardly Dog*, *Spider-Man (1994)*.
-  - **Hungama & Anime Classics**: *Shinchan* (Hindi Theme: "Mera Naam Bhi Shinchan Hai"), *Doraemon* (Hindi Track: "Zindagi Sawar Du"), *Pokémon*.
-  - **Doordarshan Hits**: *The Jungle Book (Mowgli: Jungle Jungle Baat Chali Hai)*, *DuckTales (Hindi)*, *TaleSpin (Hindi)*.
-  - **Iconic Indian Commercials**: *Center Fruit* ("Kaisi Jeebh Laplapayee"), *Tata Docomo* (Signature Tune), *Vodafone Zoozoos* (Classic IPL Ads), *Imperial Blue* ("Men Will Be Men"), *Set Wet* ("Very! Very! Sexy"), *Dhara Jalebi* ("Jalebi?!"), *Washing Powder Nirma*, *Cadbury Dairy Milk* (Cricket Match), *Hamara Bajaj*, *Action Shoes* (School Time), *Fevicol*.
-  - **Cartoon Episodes**: *Shinchan (Hindi)*, *Doraemon (Hindi)*, *Tom & Jerry*, *The Jungle Book*, *Popeye the Sailor*, *Mr. Bean Animated*, *Superman (Fleischer 1941)*, *Looney Tunes (Bugs Bunny)*, *The Pink Panther*.
+  - **Cartoon Network Classics**: *Ed, Edd n Eddy*, *The Powerpuff Girls*, *Dexter's Laboratory*, *Johnny Bravo*, *Swat Kats*, *Courage the Cowardly Dog*, *Ben 10*, *Dragon Ball Z*, *Beyblade*, *Spider-Man (1994)*.
+  - **Hungama, Pogo & Anime Classics**: *Shinchan* (Hindi Theme), *Doraemon* (Hindi Track), *Takeshi's Castle* (Javed Jaffrey), *Kochikame*, *Oswald*, *Noddy*, *Pokémon*.
+  - **Indian TV & Doordarshan Gems**: *Shaka Laka Boom Boom*, *Shararat*, *Son Pari*, *Shaktimaan*, *The Jungle Book (Mowgli)*, *DuckTales (Hindi)*, *TaleSpin (Hindi)*.
+  - **Iconic Indian Commercials**: *Center Fruit* ("Kaisi Jeebh Laplapayee"), *Tata Docomo* (Signature Tune), *Vodafone Zoozoos* (IPL Ads), *Imperial Blue* ("Men Will Be Men"), *Set Wet* ("Very! Very! Sexy"), *Melody* ("Melody itni chocolaty kyun hai"), *Mentos* ("Dimag ki batti jala de"), *Cadbury 5 Star* (Ramesh & Suresh), *Cadbury Dairy Milk* (Pappu Pass Ho Gaya & Cricket Girl), *Alpenliebe* (Crocodile & Kajol), *Amul* (The Taste of India), *Dhara Jalebi* ("Jalebi?!"), *Washing Powder Nirma*, *Hamara Bajaj*, *Action Shoes*, *Fevicol*.
+  - **Episodes**: *Shinchan (Hindi)*, *Doraemon (Hindi)*, *Noddy (Hindi)*, *Oswald*, *Tom & Jerry*, *The Jungle Book*, *Popeye the Sailor*, *Mr. Bean Animated*, *Superman (Fleischer 1941)*, *Looney Tunes (Bugs Bunny)*, *The Pink Panther*.
 
 - **Interactive 90s Handheld Remote Control**:
   - Click on the remote lying on the carpet rug in the illustration to pick it up!
